@@ -10,7 +10,7 @@ programa
 
     escreva("--- ENTRADA DE DADOS ---\n")
     //LAÇO PARA PREENCHER O VETOR
-    para(i =0; i < 4;i++ )
+    para(i =0; i < 4;i++)
     {
       escreva("Digite a nota ", i + 1, ": ")
       leia(notas[i])
